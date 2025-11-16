@@ -1,0 +1,40 @@
+@startuml
+interface com.example.ex0251.ex2.Flyable {
++ void fly()
+}
+
+class com.example.ex0251.ex2.Dog {
++ void eat()
++ void makeSound()
++ void run()
+}
+class com.example.ex0251.ex2.Cat {
++ void eat()
++ void makeSound()
++ void run()
+}
+
+class com.example.ex0251.ex2.Bird {
++ void eat()
++ void makeSound()
++ void fly()
+}
+
+abstract class com.example.ex0251.ex2.Animal {
++ {abstract}void eat()
++ {abstract}void makeSound()
+}
+
+interface com.example.ex0251.ex2.Runnable {
++ void run()
+}
+
+
+
+com.example.ex0251.ex2.Runnable <|.. com.example.ex0251.ex2.Cat
+com.example.ex0251.ex2.Animal <|-- com.example.ex0251.ex2.Cat
+com.example.ex0251.ex2.Runnable <|.. com.example.ex0251.ex2.Dog
+com.example.ex0251.ex2.Animal <|-- com.example.ex0251.ex2.Dog
+com.example.ex0251.ex2.Flyable <|.. com.example.ex0251.ex2.Bird
+com.example.ex0251.ex2.Animal <|-- com.example.ex0251.ex2.Bird
+@enduml
