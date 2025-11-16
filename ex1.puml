@@ -1,0 +1,31 @@
+@startuml
+abstract class com.example.ex0251.ex1.Vehicle {
++ {abstract}void start()
++ {abstract}void stop()
++ {abstract}void accelerate()
+}
+
+class com.example.ex0251.ex1.Car {
++ void start()
++ void stop()
++ void accelerate()
+}
+
+class com.example.ex0251.ex1.Motorcycle {
++ void start()
++ void stop()
++ void accelerate()
+}
+
+class com.example.ex0251.ex1.Bicycle {
++ void start()
++ void stop()
++ void accelerate()
+}
+
+
+
+com.example.ex0251.ex1.Vehicle <|-- com.example.ex0251.ex1.Car
+com.example.ex0251.ex1.Vehicle <|-- com.example.ex0251.ex1.Motorcycle
+com.example.ex0251.ex1.Vehicle <|-- com.example.ex0251.ex1.Bicycle
+@enduml
